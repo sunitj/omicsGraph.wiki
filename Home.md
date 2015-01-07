@@ -19,7 +19,7 @@ Thank You!
 * Neo4j version 2.1.6
 * OS:
 
-	![About my Mac](images/about_this_mac.png)
+	![About my Mac](http://i.imgur.com/3QIWC7e.png)
 
 ## Create your own Neo4j graph of Twitter data:
 
